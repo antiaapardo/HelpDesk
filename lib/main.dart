@@ -160,12 +160,12 @@ class _DetalleScreenState extends State<DetalleScreen> {
                         child: Container(
                           padding: const EdgeInsets.symmetric(horizontal: 40, vertical: 10),
                           decoration: BoxDecoration(color: Colors.indigo.withOpacity(0.1), borderRadius: BorderRadius.circular(10)),
-                          child: Text('$horasEstimadas h', style: const TextStyle(fontSize: 40, fontWeight: FontWeight.bold)),
+                          child: Text('$horasEstimadas', style: const TextStyle(fontSize: 40, fontWeight: FontWeight.bold)),
                         ),
                       ),
 
                       const SizedBox(width: 20),
-                      IconButton.filled(onPressed: () => _ajustarTiempo(1), icon: const Icon(Icons.add)),
+                      IconButton.filled(onPressed: () => _ajustarTiempo(0), icon: const Icon(Icons.add)),
                     ],
                   ),
                 ),
